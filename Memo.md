@@ -1,2 +1,3 @@
 - [renoguyon/vuejs-noty](https://github.com/renoguyon/vuejs-noty)
 - [nikitamarcius/vue-notice](https://github.com/nikitamarcius/vue-notice)
+- [Creating Libraries - Angular](https://angular.io/guide/creating-libraries)
